@@ -1,0 +1,17 @@
+.next/
+node_modules/
+.DS_Store
+*.log
+.env*
+
+# Local reference material and working notes
+kaynaklar/
+tmp/
+ilerleme.md
+next-chat-prompt.md
+estiem.md
+
+# Deployment/local tool state
+.vercel/
+out/
+coverage/
